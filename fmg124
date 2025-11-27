@@ -1,0 +1,6 @@
+cd leadman-crm
+git init
+git remote add origin https://github.com/fmg124/leadman-crm.git
+git add .
+git commit -m "Versión inicial del CRM Leadman CAPITAL"
+git push -u origin master
